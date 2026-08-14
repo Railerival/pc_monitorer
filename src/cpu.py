@@ -4,7 +4,7 @@ cpu_freq = psutil.cpu_freq()
 current_cpu_freq = cpu_freq.current #✅
 
 cpu_percent = psutil.cpu_percent(interval = 3)
-print(cpu_percent)
+#print(cpu_percent) gives 6
 
 
 
