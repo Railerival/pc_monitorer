@@ -1,0 +1,6 @@
+{
+    'acpitz': [shwtemp(label='', current=42.0, high=None, critical=None)], 
+    'nvme': [shwtemp(label='Composite', current=31.85, high=82.85, critical=84.85), shwtemp(label='Sensor 1', current=31.85, high=65261.85, critical=65261.85)],
+    'k10temp': [shwtemp(label='Tctl', current=43.75, high=None, critical=None)], 
+    'amdgpu': [shwtemp(label='edge', current=43.0, high=None, critical=None)]
+}

@@ -1,0 +1,1 @@
+the project is incomplete needs a few more features like alarm if exceeds values and terminal updates and all, and the code has a lot of unnecessar comments and all, and the code might not work for another person as it is hardcoded
