@@ -22,3 +22,5 @@ if __name__ == "__main__":
     print(nvme_temp)
     print(gpu_temp)
     print(k10temp)
+
+print()
